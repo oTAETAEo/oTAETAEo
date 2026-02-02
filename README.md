@@ -16,7 +16,7 @@ Here are some ideas to get you started:
 ![header](https://capsule-render.vercel.app/api?type=waving&color=auto&height=300&text=Hi%20there👏&fontColor=483D8B)
 
 <div align=center> 
-<h1>Hello Welcome my GitHud😊   </h1>  
+<h1>Hello Welcome my GitHub😊   </h1>  
 <br>
 </div>
   
